@@ -1,0 +1,48 @@
+
+[window]
+decorations="none"
+opacity=0.8
+padding={x=4,y=4}
+
+
+
+[[keyboard.bindings]]
+mods="Alt"
+key="Enter"
+action="None"
+
+[[keyboard.bindings]]
+mods="Alt"
+key="K"
+action="None"
+
+[[keyboard.bindings]]
+mods="Alt"
+key="f"
+action="None"
+
+[[keyboard.bindings]]
+mods="Alt"
+key="Tab"
+action="None"
+
+
+
+[font]
+normal.family = "Hack Nerd Font Mono"
+size = 20.0
+
+[colors.primary]
+background = "#303446"
+foreground = "#c6d0f5"
+dim_foreground = "#838ba7"
+bright_foreground = "#c6d0f5"
+
+[colors.cursor]
+text = "#303446"
+cursor = "#BF77F6"
+
+[colors.vi_mode_cursor]
+text = "#303446"
+cursor = "#babbf1"
+
